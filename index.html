@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>PulseTrack — Sports & Health</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- STATUS BAR -->
+  <div class="status-bar">
+    <span class="time">9:41</span>
+    <div class="status-icons">
+      <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><rect x="0" y="3" width="3" height="9" rx="1" fill="currentColor" opacity="0.4"/><rect x="4.5" y="2" width="3" height="10" rx="1" fill="currentColor" opacity="0.6"/><rect x="9" y="0.5" width="3" height="11.5" rx="1" fill="currentColor"/><rect x="13.5" y="0.5" width="2.5" height="11.5" rx="1" fill="currentColor"/></svg>
+      <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M8 2C5.5 2 3.3 3.1 1.8 4.8L0 3C2 1.1 4.9 0 8 0s6 1.1 8 3l-1.8 1.8C12.7 3.1 10.5 2 8 2z" fill="currentColor"/><path d="M8 6c-1.4 0-2.7.6-3.6 1.5L2.6 5.7C4 4.1 5.9 3 8 3s4 1.1 5.4 2.7l-1.8 1.8C10.7 6.6 9.4 6 8 6z" fill="currentColor" opacity="0.7"/><circle cx="8" cy="10" r="2" fill="currentColor"/></svg>
+      <div class="battery">
+        <div class="battery-fill" style="width:72%"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN SCROLL CONTAINER -->
+  <main class="screen">
+
+    <!-- HEADER -->
+    <header class="app-header">
+      <div class="greeting">
+        <p class="greeting-sub">Good morning,</p>
+        <h1 class="greeting-name">Alex <span class="wave">👋</span></h1>
+      </div>
+      <button class="avatar-btn" aria-label="Profile">
+        <img src="https://i.pravatar.cc/80?img=11" alt="Alex's avatar" class="avatar" />
+        <span class="notif-dot"></span>
+      </button>
+    </header>
+
+    <!-- DAILY RINGS CARD -->
+    <section class="rings-card">
+      <div class="rings-label">
+        <h2 class="section-title">Today's Goals</h2>
+        <span class="date-badge">Mon, Jun 15</span>
+      </div>
+
+      <div class="rings-wrapper">
+        <!-- SVG RINGS -->
+        <svg class="rings-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <!-- Move ring (outer) -->
+          <circle class="ring-bg" cx="100" cy="100" r="88" />
+          <circle class="ring move-ring" cx="100" cy="100" r="88"
+            stroke-dasharray="553" stroke-dashoffset="138" />
+          <!-- Exercise ring (middle) -->
+          <circle class="ring-bg" cx="100" cy="100" r="68" />
+          <circle class="ring exercise-ring" cx="100" cy="100" r="68"
+            stroke-dasharray="427" stroke-dashoffset="171" />
+          <!-- Stand ring (inner) -->
+          <circle class="ring-bg" cx="100" cy="100" r="48" />
+          <circle class="ring stand-ring" cx="100" cy="100" r="48"
+            stroke-dasharray="302" stroke-dashoffset="60" />
+          <!-- Centre stats -->
+          <text x="100" y="91" class="ring-center-num">75%</text>
+          <text x="100" y="108" class="ring-center-label">Daily Goal</text>
+        </svg>
+
+        <!-- RING LEGEND -->
+        <div class="ring-legend">
+          <div class="legend-item">
+            <span class="legend-dot move"></span>
+            <div>
+              <p class="legend-label">Move</p>
+              <p class="legend-value">620 <span>/ 820 kcal</span></p>
+            </div>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot exercise"></span>
+            <div>
+              <p class="legend-label">Exercise</p>
+              <p class="legend-value">28 <span>/ 45 min</span></p>
+            </div>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot stand"></span>
+            <div>
+              <p class="legend-label">Stand</p>
+              <p class="legend-value">10 <span>/ 12 hrs</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK STATS ROW -->
+    <div class="stats-row">
+      <div class="stat-chip">
+        <span class="stat-icon">🔥</span>
+        <div>
+          <p class="stat-num">1,284</p>
+          <p class="stat-lbl">Calories</p>
+        </div>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-icon">👟</span>
+        <div>
+          <p class="stat-num">8,430</p>
+          <p class="stat-lbl">Steps</p>
+        </div>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-icon">💧</span>
+        <div>
+          <p class="stat-num">1.6L</p>
+          <p class="stat-lbl">Water</p>
+        </div>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-icon">❤️</span>
+        <div>
+          <p class="stat-num">72</p>
+          <p class="stat-lbl">BPM</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- WORKOUT SECTION -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Today's Workout</h2>
+        <a href="#" class="see-all">See all</a>
+      </div>
+
+      <!-- ACTIVE WORKOUT CARD -->
+      <div class="workout-card featured">
+        <div class="workout-badge">In Progress</div>
+        <div class="workout-info">
+          <p class="workout-type">Upper Body Strength</p>
+          <h3 class="workout-name">Push Day A</h3>
+          <div class="workout-meta">
+            <span>⏱ 42 min</span>
+            <span>🔥 380 kcal</span>
+            <span>💪 6 exercises</span>
+          </div>
+        </div>
+        <button class="resume-btn">Resume</button>
+      </div>
+
+      <!-- NEXT WORKOUT CARDS -->
+      <div class="workout-mini-grid">
+        <div class="workout-mini">
+          <div class="mini-icon run"></div>
+          <p class="mini-name">5K Run</p>
+          <p class="mini-detail">6:00 PM · 30 min</p>
+        </div>
+        <div class="workout-mini">
+          <div class="mini-icon yoga"></div>
+          <p class="mini-name">Yoga Flow</p>
+          <p class="mini-detail">7:30 PM · 20 min</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HEART RATE SECTION -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Heart Rate</h2>
+        <span class="badge-live">● LIVE</span>
+      </div>
+      <div class="heart-card">
+        <div class="hr-left">
+          <p class="hr-bpm">72 <span>BPM</span></p>
+          <p class="hr-zone">Zone 2 · Fat Burn</p>
+          <div class="zone-bar">
+            <div class="zone-fill" style="width:58%"></div>
+          </div>
+          <p class="zone-range">60–75 BPM target</p>
+        </div>
+        <!-- Mini sparkline -->
+        <svg class="sparkline" viewBox="0 0 120 50" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="sparkGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#00C9B1" stop-opacity="0.4"/>
+              <stop offset="100%" stop-color="#00C9B1" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path class="spark-fill" d="M0,30 C10,28 15,20 25,22 C35,24 38,18 50,16 C60,14 65,22 75,20 C85,18 90,24 100,22 C110,20 115,26 120,24 L120,50 L0,50Z" fill="url(#sparkGrad)"/>
+          <path class="spark-line" d="M0,30 C10,28 15,20 25,22 C35,24 38,18 50,16 C60,14 65,22 75,20 C85,18 90,24 100,22 C110,20 115,26 120,24" />
+          <circle class="spark-dot" cx="120" cy="24" r="3" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENT BANNER -->
+    <div class="achievement-banner">
+      <span class="ach-icon">🏅</span>
+      <div class="ach-text">
+        <p class="ach-title">New Personal Best!</p>
+        <p class="ach-sub">You hit 8,000+ steps 5 days in a row</p>
+      </div>
+      <button class="ach-share">Share</button>
+    </div>
+
+    <!-- SPACER for bottom nav -->
+    <div style="height: 90px;"></div>
+  </main>
+
+  <!-- BOTTOM NAV -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" aria-label="Home">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12L12 3L21 12V21H15V15H9V21H3V12Z" fill="currentColor"/></svg>
+      <span>Home</span>
+    </button>
+    <button class="nav-item" aria-label="Activity">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Activity</span>
+    </button>
+    <button class="nav-fab" aria-label="Add workout">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><line x1="12" y1="5" x2="12" y2="19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><line x1="5" y1="12" x2="19" y2="12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+    </button>
+    <button class="nav-item" aria-label="Nutrition">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Nutrition</span>
+    </button>
+    <button class="nav-item" aria-label="Profile">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Profile</span>
+    </button>
+  </nav>
+
+</body>
+</html>
